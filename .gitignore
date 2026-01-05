@@ -1,0 +1,28 @@
+# Python virtual environment
+finance-tracker-backend/venv/
+
+# SQLite database file
+finance-tracker-backend/finance_tracker.db
+
+# PostgreSQL Installer (specific file from user)
+postgresql-18.1-2-windows-x64.exe
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE/Editor specific files
+.vscode/
+.idea/
+
+# Frontend build artifacts and dependencies
+finance-tracker-frontend/dist/
+finance-tracker-frontend/node_modules/
+finance-tracker-frontend/coverage/
+
+# Sensitive configuration files (if any)
+# .env # Uncomment if you add sensitive info later and don't want to commit it
+
+# OS generated files
+.DS_Store
+Thumbs.db
